@@ -5,3 +5,11 @@ Version: 0.1.0
 Requires PHP: 8.1
 Text Domain: wc-engineering-lab
 */
+
+.site-nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+	list-style: none;
+	padding: 0;
+}
