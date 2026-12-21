@@ -18,6 +18,14 @@
 		'fallback_cb'     => false,
 	) );
 	?>
+
+	<!-- cart -->
+	<?php if ( function_exists( 'WC' ) && WC()->cart ) : ?>
+		<a class="wcel-cart-link" href="<?php echo esc_url( wc_get_cart_url() ); ?>">
+			<?php esc_html_e( 'Cart', 'wc-engineering-lab' ); ?>
+			(<span class="wcel-cart-count"><?php echo (int) WC()->cart->get_cart_contents_count(); ?></span>)
+		</a>
+	<?php endif; ?>
 </header>
 
 <main>

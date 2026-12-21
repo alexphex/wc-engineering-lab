@@ -6,6 +6,7 @@ Requires PHP: 8.1
 Text Domain: wc-engineering-lab
 */
 
+/* navigation */
 .site-nav ul {
 	display: flex;
 	flex-wrap: wrap;
@@ -13,3 +14,12 @@ Text Domain: wc-engineering-lab
 	list-style: none;
 	padding: 0;
 }
+
+/* cart */
+.wcel-qty-btn {
+	width: 2rem;
+	height: 2rem;
+	cursor: pointer;
+}
+.wcel-qty-btn:disabled { opacity: .5; }
+tr.is-loading { opacity: .5; pointer-events: none; }
