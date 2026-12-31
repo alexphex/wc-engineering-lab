@@ -23,3 +23,16 @@ Text Domain: wc-engineering-lab
 }
 .wcel-qty-btn:disabled { opacity: .5; }
 tr.is-loading { opacity: .5; pointer-events: none; }
+
+/* images */
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+.woocommerce ul.products li.product img,
+.woocommerce-product-gallery__image img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
